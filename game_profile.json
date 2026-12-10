@@ -1,0 +1,421 @@
+{
+  "posting_rules": {
+    "max_characters": 450,
+    "language": "Tiếng Việt tự nhiên, văn phong game thủ Threads (gần gũi, có chút hài hước hoặc kích thích tò mò, tránh giọng văn quảng cáo sáo rỗng kiểu 'siêu phẩm', 'đỉnh cao', 'tải ngay kẻo lỡ').",
+    "hashtag_limit": 2,
+    "cooldown_days": 14
+  },
+  "core_info": {
+    "game_name": "Loftleaf — Đảo Mây Thư Thái",
+    "tagline": "Dựng nhà gỗ, trồng vườn 3D và chill Pomodoro trên đảo mây.",
+    "genre": "3D Cozy Life Sim / Nông trại, Trang trí nhà gỗ & Pomodoro thư giãn (WebGL & PWA)",
+    "play_url": "https://loftleaf.pages.dev",
+    "target_audience": "Gen Z, sinh viên, dân văn phòng và freelancer yêu thích dòng game cozy nhẹ nhàng (Stardew Valley, Animal Crossing), mê trang trí phòng ốc 3D, thích nuôi thú cưng và tìm một góc mở tab chạy Pomodoro kèm nhạc Lo-fi tiếng mưa để vừa tập trung vừa thư giãn mà không bị ép cày hay dính quảng cáo chen ngang.",
+    "usp": [
+      "Đi bộ góc nhìn thứ nhất trên hòn đảo mây 3D, tự vẽ mặt bằng nhà 2D chuyển thẳng thành nhà gỗ 3D và mở rộng đảo qua 4 cấp (từ 15×15m lên tới 29×29m).",
+      "Chuỗi nông trại & bếp nghệ nhân trọn vẹn: 5 giống cây trồng, 4 loài vật nuôi (tùy chọn nhánh lấy trứng/sữa lặp lại hoặc thịt), Lò nướng gạch & Máy làm phô mai với 9 món bánh nướng, cùng cún Bơ và mèo Mochi chạy quanh đảo tặng hộp quà mỗi 3–5 giờ.",
+      "Máy Tính 3D ngay trong phòng như hệ điều hành mini: đặt đồ giao bằng thùng giấy ngoài hiên phải tự ra khui, làm Freelance đố vui kiếm xu, bật đồng hồ Pomodoro toàn cảnh đảo mây và đọc lời nhắn Trạm Chữa Lành theo từng khung giờ.",
+      "Chu trình ngày–đêm 4 giai đoạn (hỗ trợ đồng bộ 24 giờ ngoài đời thật), 5 bản nhạc Lo-fi cùng tiếng mưa tự tổng hợp siêu nhẹ bằng Web Audio, kèm Easter Egg Đêm Cực Quang hiếm gặp.",
+      "Chơi miễn phí ngay trên trình duyệt PC & Mobile (hỗ trợ cài PWA, đồng bộ lưu game qua Hộ Chiếu Đảo Mây, tự kéo-thả vị trí Joystick & nút bấm trên điện thoại) và cam kết không quảng cáo chen ngang."
+    ],
+    "key_keywords": [
+      "Loftleaf",
+      "đảo mây thư thái",
+      "game cozy 3D",
+      "nông trại 3D trên web",
+      "trang trí nhà gỗ",
+      "Pomodoro lo-fi",
+      "game chữa lành không quảng cáo"
+    ]
+  },
+  "content_angles": [
+    {
+      "id": 1,
+      "category": "Gameplay",
+      "angle_title": "Cảm giác tự ra hiên khui thùng giao hàng 3D",
+      "key_message": "Đồ nội thất đặt mua trên PC trong Loftleaf không nhảy thẳng vào túi đồ mà được giao thành thùng carton trước hiên nhà để người chơi tự đi bộ ra khui và bày biện theo lưới 25cm.",
+      "hook_idea": "Đặt mua cái tủ lạnh hay cái nệm trong game, shipper không nhét vào balo mà thả nguyên thùng giấy trước hiên nhà.",
+      "sample_post": "Đặt mua cái tủ lạnh hay cái nệm trong game, thay vì chui thẳng vào túi đồ thì shipper thả nguyên thùng carton trước hiên nhà.\n\nPhải tự đi bộ ra ngoài hiên khui từng hộp rồi bê vào đặt theo lưới 25cm trong phòng.\n\nCảm giác bóc seal đồ mới giữa đảo mây nó dính kỳ lạ, chơi tới lúc hết xu hồi nào không hay.\n\n#Loftleaf #GameCozy",
+      "cta_style": "comment_link",
+      "first_comment_template": "Bạn nào muốn tự tay ra hiên khui hộp giữa đảo mây thì ghé chơi thử miễn phí ngay trên web ở đây nhé: {play_url}"
+    },
+    {
+      "id": 2,
+      "category": "Gameplay",
+      "angle_title": "Bật PC 3D trong nhà vừa gõ Freelance vừa chạy Pomodoro",
+      "key_message": "Chiếc máy tính 3D trong phòng cho phép làm nhiệm vụ Freelance đố vui kiếm xu, đồng thời bật chế độ Pomodoro toàn cảnh đảo mây cùng tiếng mưa Lo-fi để học tập và làm việc ngoài đời thật.",
+      "hook_idea": "Ngồi chạy deadline ngoài đời đã mệt, vô game mình lại đi bộ tới bàn bật cái PC 3D lên gõ Freelance kiếm xu mua bò.",
+      "sample_post": "Ngồi làm việc ngoài đời đã mệt, vô game mình lại đi bộ tới bàn bật cái máy tính 3D lên gõ Freelance trả lời đố vui kiếm xu mua bò.\n\nNhưng khoái nhất là chế độ Pomodoro toàn cảnh đảo mây + tiếng mưa lofi. Để treo một góc màn hình chạy deadline mà đỡ căng thẳng hẳn.\n\nAi hay chạy task đêm thử kiểu này chưa?",
+      "cta_style": "comment_link",
+      "first_comment_template": "Góc mở tab chạy Pomodoro kèm nhạc Lo-fi & tiếng mưa cho mấy bạn hay thức đêm nè: {play_url}"
+    },
+    {
+      "id": 3,
+      "category": "Gameplay",
+      "angle_title": "Tự vẽ mặt bằng nhà 2D dựng thẳng thành nhà gỗ 3D",
+      "key_message": "Người chơi có thể mở rộng đảo qua 4 cấp từ 15×15m lên 29×29m và tự do vẽ lại sơ đồ căn nhà 2D để dựng thành ngôi nhà gỗ 3D rộng tối đa 405.6m².",
+      "hook_idea": "Bắt đầu chỉ có căn nhà gỗ 5×5m với cái nệm cũ, nhưng trong Loftleaf bạn tự vẽ mặt bằng 2D rồi dựng thành nhà 3D luôn.",
+      "sample_post": "Bắt đầu chỉ có căn nhà gỗ 5×5m với cái nệm cũ, nhưng trong Loftleaf bạn tự vẽ lại mặt bằng 2D rồi bấm một cái nó dựng thành nhà 3D luôn.\n\nLên đảo cấp 4 mở rộng sân 29×29m, xây nhà to tới 405m² lắp cửa sổ ngắm mây trôi, nuôi gà cừu bò đủ cả.\n\nChơi thẳng trên web không cần cài nặng máy: {play_url}\n\n#Loftleaf",
+      "cta_style": "direct_link",
+      "first_comment_template": "Mẹo nhỏ là chơi trên PC hay điện thoại đều chạy mượt, nhớ bấm link trên hoặc vào đây nhé: {play_url}"
+    },
+    {
+      "id": 4,
+      "category": "Story",
+      "angle_title": "Trạm Chữa Lành & bầu không khí đêm đèn lồng",
+      "key_message": "Trạm Chữa Lành trên PC gửi những lời nhắn dịu dàng đổi theo đúng 4 khung giờ ngày–đêm và Đêm Cực Quang, biến hòn đảo mây thành góc trú ẩn tinh thần nhẹ nhàng.",
+      "hook_idea": "2 giờ sáng chưa ngủ được, mở game bật chế độ đồng bộ giờ thật thì hòn đảo cũng đang chìm trong đêm đèn lồng yên ắng.",
+      "sample_post": "2 giờ sáng chưa ngủ được, mở Loftleaf lên bật chế độ đồng bộ giờ thật thì hòn đảo cũng đang chìm trong đêm đèn lồng yên ắng.\n\nBấm vào Trạm Chữa Lành trên PC thấy dòng nhắn: đừng mang lo âu vào giấc ngủ, ngoài kia trăng sao canh giùm rồi.\n\nTự dưng thấy nhẹ lòng ngang, kiểu một góc trú ẩn đúng nghĩa.",
+      "cta_style": "comment_link",
+      "first_comment_template": "Ai cần một góc nhỏ yên tĩnh nghe tiếng mưa và đọc vài dòng chữa lành thì ghé đảo mây ở đây nha: {play_url}"
+    },
+    {
+      "id": 5,
+      "category": "Story",
+      "angle_title": "Cuộc sống trên đảo cùng cún Bơ và mèo Mochi",
+      "key_message": "Hai người bạn thú cưng Cún Con Vàng Kem (Bơ) và Mèo Con Kem Hồng (Mochi) tự do dạo chơi, ngồi nghỉ quanh đảo và tặng hộp quà xu mỗi 3–5 tiếng khi được vuốt ve.",
+      "hook_idea": "Nhận nuôi cún vàng tên Bơ với mèo kem hồng tên Mochi tưởng chỉ để ngắm cho vui, ai dè tụi nó còn tự đi kiếm quà về.",
+      "sample_post": "Nhận nuôi cún vàng tên Bơ với mèo kem hồng tên Mochi tưởng chỉ để ngắm cho vui.\n\nAi dè hai đứa cứ lon ton chạy quanh vườn, lúc ngồi nghỉ lúc chạy lại gần. Thỉnh thoảng vuốt ve xong tụi nó còn tha về hộp quà xu mỗi 3–5 tiếng nữa.\n\nĐi làm về mở tab lên thấy con cún chạy ra hiên tự dưng đỡ mệt.\n\n#Loftleaf",
+      "cta_style": "comment_link",
+      "first_comment_template": "Lên đảo nhận nuôi Bơ với Mochi liền ở đây nè, chơi trực tiếp trên trình duyệt luôn: {play_url}"
+    },
+    {
+      "id": 6,
+      "category": "Story",
+      "angle_title": "Hành trình 12 cấp từ Mầm Xanh đến Đảo Mây Trọn Vẹn",
+      "key_message": "Lộ trình 12 cấp độ được thiết kế theo nhịp thư thái 15–30 phút mỗi ngày, đi từ căn chòi 5×5m với 600 xu đến nông trại nghệ nhân trù phú mà không áp lực đua top.",
+      "hook_idea": "Khởi đầu ở cấp 1 'Mầm Xanh' chỉ có 600 xu, vài khóm lúa và tấm nệm cũ đặt tạm góc nhà.",
+      "sample_post": "Khởi đầu ở cấp 1 'Mầm Xanh' chỉ có 600 xu, mảnh vườn nhỏ trồng vài khóm lúa và tấm nệm cũ đặt tạm góc nhà.\n\nChơi tà tà mỗi ngày 15 phút, từ từ mở Lò gạch nướng bánh, Cừu bông Mây, Vườn dâu rồi lên cấp 12 'Đảo Mây Trọn Vẹn'.\n\nKhông ép nạp, không đua top, ghé đảo chơi thử tại đây nhé: {play_url}\n\n#GameCozy",
+      "cta_style": "direct_link",
+      "first_comment_template": "Gợi ý nhẹ cho người mới: vào game nhớ khui Hộp Quà Chào Mừng trước hiên nhà nha! Link đảo: {play_url}"
+    },
+    {
+      "id": 7,
+      "category": "Tips",
+      "angle_title": "Mẹo ghép luống đất thu một chạm & bình tưới x1.5",
+      "key_message": "Đặt các ô đất liền kề nhau để mở khóa nút Thu cả luống tiện lợi và dùng Bình tưới (10 lượt) tăng tốc sinh trưởng x1.5 trong 90 giây cho các giống cây lâu lớn.",
+      "hook_idea": "Mẹo nhỏ cho mấy bạn mới lên đảo Loftleaf đỡ mỏi tay khi làm vườn nè.",
+      "sample_post": "Mẹo nhỏ cho mấy bạn mới lên đảo Loftleaf đỡ mỏi tay nè:\n\n1. Đặt nhiều ô đất sát cạnh nhau thành luống dài để bấm Thu cả luống một phát gọn ơ.\n2. Bình tưới có 10 lượt giúp cây lớn nhanh x1.5 trong 90 giây, cứ ưu tiên tưới cho Cà chua, Dâu tây hoặc Cây Cam.\n\nĐừng để bình tưới nằm mốc trong balo nha!",
+      "cta_style": "comment_link",
+      "first_comment_template": "Ai chưa thử cảm giác quẹt một phát thu sạch nguyên luống lúa chín vàng thì vào đây chơi thử nha: {play_url}"
+    },
+    {
+      "id": 8,
+      "category": "Tips",
+      "angle_title": "Bí kíp nâng Cozy Score để nhân thưởng xu Freelance",
+      "key_message": "Trang trí nhà cửa bằng nội thất, cửa sổ, thú cưng và cây cam chín giúp tăng Điểm Cozy và Hệ số Cozy Multiplier, từ đó nhân cao phần thưởng xu khi làm Freelance.",
+      "hook_idea": "Hồi mới chơi mình toàn bán sạch lúa rồi để nhà trống trơn, thảo nào làm Freelance xu lên chậm rì.",
+      "sample_post": "Hồi mới chơi mình toàn bán sạch lúa rồi để nhà trống trơn, thảo nào làm Freelance xu lên chậm.\n\nHóa ra mỗi món nội thất, cửa sổ, thú cưng hay cả cây cam chín đều cộng điểm Cozy Score, đẩy Hệ số Cozy lên giúp thưởng kiếm xu cao hơn hẳn.\n\nCứ trang trí phòng ấm áp trước rồi hãy cày xu, lời hơn nhiều.\n\n#Loftleaf",
+      "cta_style": "comment_link",
+      "first_comment_template": "Lên đảo sắm cái thảm, chậu Monstera với mở cửa sổ đón nắng thử coi hệ số Cozy tăng sướng lắm: {play_url}"
+    },
+    {
+      "id": 9,
+      "category": "Tips",
+      "angle_title": "Chọn nhánh chăn nuôi & chế biến bánh kiếm lời cao",
+      "key_message": "Với Gà và Bò, chọn nhánh thu Trứng (10 phút) và Sữa (30 phút) lặp lại rồi chế biến qua Lò gạch và Máy làm phô mai sẽ sinh lời bền vững hơn nhiều so với bán nguyên liệu thô.",
+      "hook_idea": "Kinh nghiệm xương máu nuôi Gà với Bò trong Loftleaf: đừng vội chọn nhánh lấy thịt ngay nếu vốn còn mỏng.",
+      "sample_post": "Kinh nghiệm xương máu nuôi Gà với Bò trong Loftleaf: đừng vội chọn nhánh lấy thịt ngay nếu vốn còn mỏng.\n\nCứ chọn lấy Trứng (10p) và Sữa (30p) lặp lại để gom nguyên liệu đưa vào Lò nướng & Máy làm phô mai.\n\nLàm bánh dâu, tart cam hay phô mai cà chua bán ở Chợ Nông Sản lãi gấp mấy lần bán thô luôn: {play_url}",
+      "cta_style": "direct_link",
+      "first_comment_template": "Lên cấp 5 mở Lò nướng gạch và cấp 8 mở Máy làm phô mai gỗ sồi là bắt đầu giàu nhanh lắm đó: {play_url}"
+    },
+    {
+      "id": 10,
+      "category": "Challenge",
+      "angle_title": "Săn Easter Egg bí mật: Đêm Cực Quang (Aurora Borealis)",
+      "key_message": "Loftleaf ẩn giấu một sự kiện bầu trời hiếm gặp là Đêm Cực Quang với thành tựu bí mật 'Người Ngắm Cực Quang' thưởng 120 XP và 750 xu cho ai đủ duyên bắt gặp.",
+      "hook_idea": "Trong danh sách thành tựu của Loftleaf có một huy hiệu bị ẩn mang tên 'Người Ngắm Cực Quang'.",
+      "sample_post": "Trong danh sách thành tựu của Loftleaf có một huy hiệu bị ẩn mang tên 'Người Ngắm Cực Quang'.\n\nBầu trời đêm bình thường chỉ có trăng sao với đèn lồng, nhưng lâu lâu hiếm lắm mới xuất hiện một Đêm Cực Quang xanh lấp lánh phủ khắp đảo mây.\n\nBắt gặp đúng lúc được cộng hẳn 120 XP và 750 xu. Có ai săn dính chưa?",
+      "cta_style": "comment_link",
+      "first_comment_template": "Thử vận may lên đảo ngắm trời đêm coi tối nay Cực Quang có ghé thăm không nè: {play_url}"
+    },
+    {
+      "id": 11,
+      "category": "Challenge",
+      "angle_title": "Thử thách đạt 480 điểm Cozy & mở khóa Đảo Cấp 4",
+      "key_message": "Huy hiệu Vàng 'Tổ Ấm Rực Rỡ' (480 điểm Cozy) và Đảo Cấp 4 Capstone (29×29m giá 18.000 xu) là mục tiêu dài hơi đầy thỏa mãn cho dân thích xây dựng góc làm việc mơ ước.",
+      "hook_idea": "Tưởng game chill là nhanh hết việc, ai dè cày tới mốc 480 điểm Cozy với mở Đảo Cấp 4 giá 18.000 xu cũng cuốn phết.",
+      "sample_post": "Tưởng game chill là dễ hết nội dung, ai dè cày tới mốc huy hiệu Vàng 'Tổ Ấm Rực Rỡ' (480 điểm Cozy) với mở Đảo Cấp 4 giá 18.000 xu cũng cuốn phết.\n\nTừ căn chòi 5×5m ban đầu mà biến thành biệt thự gỗ góc chữ L có màn hình 34 inch, tủ lạnh pastel và cả vườn cam vàng rực.\n\nMấy ông đang ở cấp mấy rồi, khoe đảo coi!",
+      "cta_style": "comment_link",
+      "first_comment_template": "Ai muốn thử sức từ 600 xu khởi điểm lên Đảo Cấp 4 Capstone thì vào đây tạo đảo nha: {play_url}"
+    },
+    {
+      "id": 12,
+      "category": "Discussion",
+      "angle_title": "Tranh luận vui: Rước Cún Bơ hay Mèo Mochi trước?",
+      "key_message": "Khơi gợi bình luận giữa hai phe yêu chó và yêu mèo khi cả Cún Con Vàng Kem (Bơ) và Mèo Con Kem Hồng (Mochi) đều là bạn đồng hành đáng yêu có chỉ số Cozy như nhau.",
+      "hook_idea": "Câu hỏi chia rẽ nội bộ cộng đồng đảo mây: tích đủ 1.800 xu đầu tiên bạn chọn Cún Bơ hay Mèo Mochi?",
+      "sample_post": "Câu hỏi chia rẽ nội bộ cộng đồng đảo mây:\n\nTích đủ 1.800 xu đầu tiên, mấy bạn sẽ rước Cún Con Vàng Kem (Bơ) chạy nhanh hăng hái hay rước Mèo Con Kem Hồng (Mochi) chảnh nhẹ nhưng hay nằm phơi nắng trước?\n\nCả hai đều cộng 18 điểm Cozy và tặng hộp quà, chỉ khác cái nết thôi. Team Chó hay Team Mèo điểm danh!",
+      "cta_style": "comment_link",
+      "first_comment_template": "Hoặc tích thêm chút xíu rước cả Bơ lẫn Mochi về chạy đầy sân luôn cho khỏi chọn, link đảo đây: {play_url}"
+    },
+    {
+      "id": 13,
+      "category": "Discussion",
+      "angle_title": "Khảo sát gu chơi: Chu kỳ 24 phút hay đồng bộ 24h thật?",
+      "key_message": "Hỏi thói quen của game thủ cozy giữa việc xem ngày–đêm trôi nhanh (1 phút = 1 giờ game) hay đồng bộ đúng giờ thực tế ngoài cửa sổ để tăng cảm giác nhập vai.",
+      "hook_idea": "Chơi game nông trại 3D mọi người thích ngày đêm trôi nhanh hay khớp đúng giờ ngoài đời thật hơn?",
+      "sample_post": "Chơi game nông trại 3D mọi người thích kiểu nào hơn?\n\nKiểu A: Chu kỳ 24 phút (1 phút = 1 giờ game) để ngắm đủ sáng – trưa – hoàng hôn – đêm chỉ trong một buổi ngồi chơi.\nKiểu B: Đồng bộ thẳng 24h ngoài đời thật, ngoài cửa sổ tối là đảo mây cũng lên đèn.\n\nMình chọn B để tối bật lofi ngắm đèn lồng chill cực.",
+      "cta_style": "comment_link",
+      "first_comment_template": "Trong Cài đặt của Loftleaf bật qua lại giữa hai chế độ lúc nào cũng được, ghé thử xem hợp gu nào nhé: {play_url}"
+    },
+    {
+      "id": 14,
+      "category": "BehindTheScenes",
+      "angle_title": "Devlog: Tự kéo-thả Joystick & nút bấm Mobile + không QC chen ngang",
+      "key_message": "Bản cập nhật mới cho phép người chơi điện thoại tự kéo-thả vị trí và chỉnh kích thước riêng từng cụm điều khiển (Joystick, nút tương tác chính, nút dời/xoay đồ), giữ vững trải nghiệm không quảng cáo chen ngang.",
+      "hook_idea": "Hôm nay vừa ngồi cập nhật lại toàn bộ giao diện cảm ứng mobile cho Loftleaf theo góp ý của anh em.",
+      "sample_post": "Hôm nay vừa ngồi cập nhật lại toàn bộ giao diện cảm ứng mobile cho Loftleaf.\n\nGiờ anh em chơi trên điện thoại có thể tự kéo thả vị trí và chỉnh cỡ riêng cho Joystick, nút tương tác chính (khui hộp, gieo hạt) và cụm nút dời/xoay đồ sao cho vừa ngón tay nhất.\n\nVẫn giữ đúng lời hứa từ ngày đầu: tuyệt đối không quảng cáo chen ngang.\n\n#IndieGame",
+      "cta_style": "comment_link",
+      "first_comment_template": "Mở trên điện thoại chơi thẳng bằng trình duyệt hoặc thêm ra màn hình chính như app đều được nha: {play_url}"
+    },
+    {
+      "id": 15,
+      "category": "BehindTheScenes",
+      "angle_title": "Hậu trường âm thanh Lo-fi viết bằng code & góc góp ý Ươm Mầm",
+      "key_message": "Toàn bộ 5 bản nhạc Lo-fi và tiếng mưa trong Loftleaf được tổng hợp trực tiếp bằng Web Audio không tốn dung lượng tải MP3, đồng thời có mục 'Ươm Mầm' để người chơi gửi góp ý trực tiếp cho dev.",
+      "hook_idea": "Bật mí hậu trường nhỏ: 5 bản nhạc Lo-fi và tiếng mưa trong Loftleaf không hề dùng file MP3 mà chạy hoàn toàn bằng code.",
+      "sample_post": "Bật mí hậu trường nhỏ của Loftleaf: 5 bản nhạc Lo-fi và tiếng mưa rả rích trong game không hề tải file MP3 nặng máy, mà được tổng hợp trực tiếp bằng Web Audio ngay trên trình duyệt nên vào game cực nhanh.\n\nMình cũng mới thêm góc 'Ươm Mầm' để nghe góp ý trực tiếp từ người chơi.\n\nGhé đảo chơi thử rồi góp ý giúp dev nhé: {play_url}\n\n#Loftleaf #IndieDev",
+      "cta_style": "direct_link",
+      "first_comment_template": "Vào game nhớ bật loa nhỏ nhỏ nghe thử tiếng mưa và ghé Cài đặt → Ươm Mầm nhắn góp ý cho mình nha: {play_url}"
+    }
+  ],
+  "media_library": [
+    {
+      "id": "media_01",
+      "type": "image",
+      "url": "/loftleaf-og-icon.jpg",
+      "needs_public_domain": true,
+      "description": "Ảnh minh họa chính độ phân giải cao (1024×1024) toàn cảnh Đảo Mây Loftleaf 3D lơ lửng giữa biển mây bông mềm dưới bầu trời xanh dịu. Trên đảo có ngôi nhà gỗ mái ngói cam ấm cúng bốc khói từ ống khói đá, cửa sổ sáng đèn vàng, dây leo xanh, hàng rào gỗ, luống rau củ cà rốt và bình tưới, chú cừu bông trắng, cún vàng đáng yêu, cây hoa anh đào nở hồng treo đèn lồng và bàn gỗ đặt máy tính ngay dưới tán cây.",
+      "best_for_categories": ["Gameplay", "Story", "Discussion", "BehindTheScenes"]
+    },
+    {
+      "id": "media_02",
+      "type": "image",
+      "url": "/loftleaf-icon.png",
+      "needs_public_domain": true,
+      "description": "Biểu tượng chính thức phiên bản PNG sắc nét của đảo mây Loftleaf với ngôi nhà gỗ ấm áp, luống vườn cà rốt, cừu bông, cún vàng, cây anh đào hồng và góc bàn máy tính ngoài trời nổi giữa những đám mây pastel.",
+      "best_for_categories": ["Story", "BehindTheScenes"]
+    },
+    {
+      "id": "media_03",
+      "type": "image",
+      "url": "/pwa-512x512.png",
+      "needs_public_domain": true,
+      "description": "Ảnh biểu tượng ứng dụng PWA (512×512) của Loftleaf hiển thị hòn đảo mây nổi 3D đầy đủ nhà gỗ, vườn cây, thú cưng và góc làm việc, phù hợp minh họa các bài về cài app web trên điện thoại.",
+      "best_for_categories": ["BehindTheScenes", "Gameplay"]
+    },
+    {
+      "id": "media_04",
+      "type": "image",
+      "url": "/assets/icons/items/shop_parcel.webp",
+      "needs_public_domain": true,
+      "description": "Hình minh họa thùng hàng carton nâu buộc dây thừng thắt nơ xinh xắn kèm tem bưu kiện phong cách vẽ tay ấm áp, đại diện cho cơ chế tự ra hiên nhà khui hộp đồ nội thất đặt mua từ PC.",
+      "best_for_categories": ["Gameplay", "Tips"]
+    },
+    {
+      "id": "media_05",
+      "type": "image",
+      "url": "/assets/icons/items/shop_computer.webp",
+      "needs_public_domain": true,
+      "description": "Hình minh họa chiếc máy tính bàn vỏ gỗ cổ điển ấm áp kèm bàn phím, trên màn hình hiện biểu tượng ngôi nhà Loftleaf, đại diện cho hệ điều hành Workstation PC (Freelance, Cửa hàng, Pomodoro, Trạm Chữa Lành).",
+      "best_for_categories": ["Gameplay", "Story", "BehindTheScenes"]
+    },
+    {
+      "id": "media_06",
+      "type": "image",
+      "url": "/assets/icons/items/pet_dog.webp",
+      "needs_public_domain": true,
+      "description": "Hình minh họa chú Cún Con Vàng Kem (Bơ) ngồi vẫy đuôi cười tươi má hồng, đeo vòng cổ nâu ấm áp theo phong cách cozy vẽ tay mềm mại.",
+      "best_for_categories": ["Story", "Discussion"]
+    },
+    {
+      "id": "media_07",
+      "type": "image",
+      "url": "/assets/icons/items/pet_cat.webp",
+      "needs_public_domain": true,
+      "description": "Hình minh họa chú Mèo Con Kem Hồng (Mochi) sọc cam nhạt, mắt to tròn má ửng hồng ngồi ngoan vểnh đuôi theo phong cách cozy.",
+      "best_for_categories": ["Story", "Discussion"]
+    },
+    {
+      "id": "media_08",
+      "type": "image",
+      "url": "/assets/icons/items/animal_sheep.webp",
+      "needs_public_domain": true,
+      "description": "Hình minh họa chú Cừu Bông Mây mặt nâu má hồng với bộ lông trắng xù bồng bềnh như mây, đại diện cho hệ thống chăn nuôi lấy lông trên đảo.",
+      "best_for_categories": ["Gameplay", "Tips", "Challenge"]
+    },
+    {
+      "id": "media_09",
+      "type": "image",
+      "url": "/assets/icons/items/proc_oven_stove.webp",
+      "needs_public_domain": true,
+      "description": "Hình minh họa Lò nướng & Bếp Gạch thủ công mái vòm đỏ cam đang rực lửa ấm áp với ống khói đá và củi xếp gọn bên dưới, dùng để nướng bánh mì, bánh dâu, tart cam và món nướng.",
+      "best_for_categories": ["Gameplay", "Tips"]
+    },
+    {
+      "id": "media_10",
+      "type": "image",
+      "url": "/assets/icons/items/proc_cheese_maker.webp",
+      "needs_public_domain": true,
+      "description": "Hình minh họa Máy làm Phô mai bằng thùng gỗ sồi đai đồng kèm tay quay ép thủ công và vòi rót, trạm chế biến mở khóa ở cấp 8.",
+      "best_for_categories": ["Tips", "Gameplay", "Challenge"]
+    },
+    {
+      "id": "media_11",
+      "type": "image",
+      "url": "/assets/icons/items/food_strawberry_cake.webp",
+      "needs_public_domain": true,
+      "description": "Hình minh họa lát Bánh Kem Dâu Tây chín mọng phủ kem tươi trắng mịn kẹp lát dâu đỏ tươi, một trong 9 món bánh nghệ nhân bán giá cao tại Chợ Nông Sản.",
+      "best_for_categories": ["Tips", "Gameplay", "Challenge"]
+    },
+    {
+      "id": "media_12",
+      "type": "image",
+      "url": "/assets/icons/items/farm_watering_can.webp",
+      "needs_public_domain": true,
+      "description": "Hình minh họa Bình tưới cây vườn phong cách cozy dùng để tưới mát luống đất và kích hoạt tăng tốc sinh trưởng x1.5 trong 90 giây.",
+      "best_for_categories": ["Tips", "Gameplay"]
+    },
+    {
+      "id": "media_13",
+      "type": "image",
+      "url": "/assets/icons/items/weather_night.webp",
+      "needs_public_domain": true,
+      "description": "Hình minh họa vầng trăng lưỡi liềm vàng dịu kèm ba ngôi sao lấp lánh, biểu trưng cho chế độ Đêm yên tĩnh, Đêm Cực Quang bí mật và chu trình đồng bộ 24 giờ thực tế.",
+      "best_for_categories": ["Story", "Challenge", "Discussion"]
+    },
+    {
+      "id": "media_14",
+      "type": "image",
+      "url": "/assets/icons/items/arch_expand_yard.webp",
+      "needs_public_domain": true,
+      "description": "Hình minh họa biểu tượng mở rộng khu đất đảo mây, đại diện cho hành trình nâng cấp từ Đảo Cấp 1 (15×15m) lên Đảo Cấp 4 Capstone (29×29m) và tự vẽ lại căn nhà 3D.",
+      "best_for_categories": ["Gameplay", "Challenge"]
+    },
+    {
+      "id": "media_15",
+      "type": "image",
+      "url": "/assets/icons/items/ui_controls.webp",
+      "needs_public_domain": true,
+      "description": "Hình minh họa biểu tượng bộ điều khiển trực quan phong cách cozy, phù hợp minh họa các bài devlog về tùy chỉnh kéo-thả Joystick và vị trí nút tương tác trên Mobile.",
+      "best_for_categories": ["BehindTheScenes", "Tips"]
+    },
+    {
+      "id": "media_16",
+      "type": "image",
+      "url": "/assets/icons/items/ui_music_note.webp",
+      "needs_public_domain": true,
+      "description": "Hình minh họa nốt nhạc phong cách ấm áp đại diện cho hệ thống 5 bản nhạc Lo-fi và tiếng mưa tự tổng hợp trực tiếp bằng Web Audio trong Loftleaf.",
+      "best_for_categories": ["BehindTheScenes", "Story", "Discussion"]
+    },
+    {
+      "id": "media_17",
+      "type": "image",
+      "url": "/media/images/gameplay_uommam_popup.jpg",
+      "needs_public_domain": true,
+      "media_source": "repo_media",
+      "description": "Ảnh chụp trong game Loftleaf hiển thị cửa sổ 'Cùng Ươm Mầm cho Loftleaf!' ngay trong căn nhà gỗ ấm áp, nơi dev gửi lời chào và mời người chơi vào Cài đặt → Ươm Mầm để góp ý trực tiếp.",
+      "best_for_categories": ["BehindTheScenes", "Discussion"]
+    },
+    {
+      "id": "media_18",
+      "type": "image",
+      "url": "/media/images/gameplay_dog_bo_gift.jpg",
+      "needs_public_domain": true,
+      "media_source": "repo_media",
+      "description": "Ảnh chụp gameplay góc nhìn thứ nhất trong đêm đèn lồng (00:40): chú Cún Con Vàng Kem (Bơ) hiện trái tim hồng bay lên sau khi được vuốt ve, bên cạnh là Hộp Quà cột nơ kèm thông báo 'Bé Bơ vui quá nên vừa tặng bạn một Hộp quà!'.",
+      "best_for_categories": ["Story", "Discussion", "Gameplay"]
+    },
+    {
+      "id": "media_19",
+      "type": "image",
+      "url": "/media/images/gameplay_farm_merge_8plots.jpg",
+      "needs_public_domain": true,
+      "media_source": "repo_media",
+      "description": "Ảnh chụp gameplay khu vườn đêm trên đảo mây hiển thị cụm 8 ô đất gỗ liền mạch kèm thông báo 'Đã ghép thành cụm 8 ô đất liền mạch! Mỗi ô trồng được loại cây riêng', phía xa có cún Bơ và đom đóm lấp lánh.",
+      "best_for_categories": ["Tips", "Gameplay"]
+    },
+    {
+      "id": "media_20",
+      "type": "image",
+      "url": "/media/images/gameplay_cat_mochi_night.jpg",
+      "needs_public_domain": true,
+      "media_source": "repo_media",
+      "description": "Ảnh chụp gameplay đêm đèn lồng: chú Mèo Con Kem Hồng (Mochi) đứng cạnh ánh đèn vàng cửa nhà gỗ cùng dòng gợi ý 'Click / [E] Vuốt ve (Thân thiết: 3) · Hộp quà sẵn sàng!', phía sau là cây anh đào hồng và cún Bơ đang đi dạo.",
+      "best_for_categories": ["Story", "Discussion"]
+    },
+    {
+      "id": "media_21",
+      "type": "image",
+      "url": "/media/images/gameplay_cottage_pets_night.jpg",
+      "needs_public_domain": true,
+      "media_source": "repo_media",
+      "description": "Ảnh chụp toàn cảnh sân vườn đêm đèn lồng cực ấm áp: cửa gỗ mở sáng đèn vàng, dây leo xanh bám tường, đèn lồng hai bên hiên, cây anh đào hồng nở rộ dưới trời sao và đom đóm cùng cả mèo Mochi lẫn cún Bơ dạo chơi trên cỏ.",
+      "best_for_categories": ["Story", "Gameplay", "Challenge", "Discussion"]
+    },
+    {
+      "id": "media_22",
+      "type": "image",
+      "url": "/media/images/gameplay_island_3d_night.jpg",
+      "needs_public_domain": true,
+      "media_source": "repo_media",
+      "description": "Ảnh chụp toàn cảnh hòn đảo mây 3D Loftleaf lơ lửng giữa biển mây ban đêm với căn nhà gỗ sáng đèn, hai cây hoa anh đào, luống vườn và hàng rào gỗ yên tĩnh.",
+      "best_for_categories": ["Story", "Challenge", "Discussion"]
+    },
+    {
+      "id": "media_23",
+      "type": "image",
+      "url": "/media/images/gameplay_island_3d_daylight.jpg",
+      "needs_public_domain": true,
+      "media_source": "repo_media",
+      "description": "Ảnh chụp toàn cảnh hòn đảo mây 3D Loftleaf vào buổi sáng nắng vàng dịu trên nền mây trắng bồng bềnh, thấy rõ nhà gỗ mái ngói cam, chuồng gà, luống đất và cây hoa anh đào hồng rực.",
+      "best_for_categories": ["Gameplay", "Story", "Challenge", "Discussion"]
+    },
+    {
+      "id": "media_24",
+      "type": "image",
+      "url": "/media/images/gameplay_day_night_compare.jpg",
+      "needs_public_domain": true,
+      "media_source": "repo_media",
+      "description": "Ảnh ghép dọc tỷ lệ 4:5 so sánh trực quan hai sắc thái thực tế trong game Loftleaf: nửa trên là 'Ban ngày — Nắng sớm trên Đảo Mây' tươi sáng, nửa dưới là 'Ban đêm — Đèn lồng & Đom đóm' ấm cúng với cửa nhà sáng đèn vàng.",
+      "best_for_categories": ["Discussion", "Story", "Gameplay", "Challenge"]
+    },
+    {
+      "id": "media_25",
+      "type": "video",
+      "url": "/media/videos/clip_pet_bo_gift.mp4",
+      "needs_public_domain": true,
+      "media_source": "repo_media",
+      "description": "Video gameplay ngắn 9 giây (có nhạc nền nhẹ nhàng): đi bộ ra sân vườn đêm đầy đom đóm, vuốt ve cún Bơ (Cún Con Vàng Kem) nổi tim hồng rồi mở hộp quà Bơ tặng nhận ngay +200 xu.",
+      "best_for_categories": ["Story", "Discussion", "Gameplay"]
+    },
+    {
+      "id": "media_26",
+      "type": "video",
+      "url": "/media/videos/clip_farm_merge_plots.mp4",
+      "needs_public_domain": true,
+      "media_source": "repo_media",
+      "description": "Video gameplay ngắn 13 giây: đặt và ghép liền mạch các ô đất thành luống vườn lớn 8 ô ngay dưới trời đêm đom đóm để dễ trồng trọt và thu hoạch gọn gàng.",
+      "best_for_categories": ["Tips", "Gameplay"]
+    },
+    {
+      "id": "media_27",
+      "type": "video",
+      "url": "/media/videos/clip_cottage_night_walk.mp4",
+      "needs_public_domain": true,
+      "media_source": "repo_media",
+      "description": "Video gameplay ngắn 13 giây: đi dạo góc nhìn thứ nhất trong đêm đèn lồng, ghé thăm mèo Mochi cạnh ánh đèn hiên nhà, đi ngang tán cây anh đào và ngắm toàn cảnh căn nhà gỗ sáng đèn cùng hai thú cưng.",
+      "best_for_categories": ["Story", "Discussion", "Challenge"]
+    },
+    {
+      "id": "media_28",
+      "type": "video",
+      "url": "/media/videos/clip_island_night_to_day.mp4",
+      "needs_public_domain": true,
+      "media_source": "repo_media",
+      "description": "Video showcase 19 giây (có nhạc Lo-fi êm dịu): xoay ngắm toàn cảnh hòn đảo mây 3D Loftleaf lung linh trong đêm đèn lồng rồi chuyển cảnh trực tiếp sang bình minh nắng vàng rực rỡ trên biển mây.",
+      "best_for_categories": ["Gameplay", "Story", "Discussion", "Challenge", "BehindTheScenes"]
+    }
+  ]
+}
