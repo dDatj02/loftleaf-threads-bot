@@ -52,7 +52,7 @@ You can also trigger a run manually anytime from **Actions → Daily Threads Aut
    - Reads `GAME_PUBLIC_URL` (falling back to `core_info.play_url` in `game_profile.json`).
    - Joins relative paths where `needs_public_domain: true` (e.g. `/loftleaf-og-icon.jpg`, `/assets/icons/items/pet_dog.webp`) cleanly into `https://...` without duplicate `//`.
 3. **Gemini Copy Generation**:
-   - Uses the modern `google-genai` SDK (`gemini-2.5-flash` by default; overridable via `GEMINI_MODEL`).
+   - Uses the modern `google-genai` SDK (`gemini-3.5-flash-lite` by default; overridable via `GEMINI_MODEL`).
    - Sends `core_info`, `posting_rules`, the chosen angle, the selected image description, and the **5 most recent posts** so Gemini avoids repeating opening hooks or phrasing.
    - Enforces natural Vietnamese Threads style, `<= 2` hashtags, and strictly **`<= 450` characters** (never exceeding Threads' 500-character limit and never slicing URLs in half).
 4. **Threads Graph API Publishing & CTA Handling**:
@@ -113,9 +113,9 @@ Go to your GitHub repository → **Settings → Secrets and variables → Action
 | `THREADS_USER_ID` | Yes | Your numeric Threads user ID (from Meta Threads Graph API) |
 | `THREADS_ACCESS_TOKEN` | Yes | Long-lived Threads OAuth access token with `threads_basic` and `threads_content_publish` permissions |
 | `GAME_PUBLIC_URL` | Optional | Public game base URL (e.g., `https://loftleaf.pages.dev` or your custom domain). Overrides `core_info.play_url`. |
-| `MEDIA_PUBLIC_BASE_URL` | Optional | Public base URL for the `media/images/` and `media/videos/` assets in this repo (e.g., `https://raw.githubusercontent.com/<user>/<repo>/main`). Defaults to `GAME_PUBLIC_URL` if you copy `media/` into Cloudflare Pages `public/`. |
+| `MEDIA_PUBLIC_BASE_URL` | Optional | Public base URL for `media/images/` and `media/videos/` (recommended: `https://cdn.jsdelivr.net/gh/<user>/<repo>@main` so `.mp4` serves with `video/mp4` Content-Type). Defaults to `GAME_PUBLIC_URL` if hosted on Cloudflare Pages. |
 
-*(Optional)* Under **Settings → Secrets and variables → Actions → Variables**, you can add `GEMINI_MODEL` (defaults to `gemini-2.5-flash`).
+*(Optional)* Under **Settings → Secrets and variables → Actions → Variables**, you can add `GEMINI_MODEL` (defaults to `gemini-3.5-flash-lite`).
 
 ### 2. Enable Workflow Write Permissions
 

@@ -34,7 +34,7 @@ except ImportError:  # pragma: no cover - optional for environments without pyth
 
 
 THREADS_API_BASE = "https://graph.threads.net/v1.0"
-DEFAULT_GEMINI_MODEL = "gemini-2.5-flash"
+DEFAULT_GEMINI_MODEL = "gemini-3.5-flash-lite"
 THREADS_HARD_CHAR_LIMIT = 450
 RECENT_POSTS_CONTEXT_LIMIT = 5
 SUPPORTED_THREADS_IMAGE_EXTS = (".jpg", ".jpeg", ".png")
